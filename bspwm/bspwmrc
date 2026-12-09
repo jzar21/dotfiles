@@ -42,6 +42,8 @@ feh --bg-fill $HOME/.config/backgrounds/dark-elegant-pattern.jpg
 xsetroot -cursor_name left_ptr &
 
 picom &
+keepassxc &
+
 # xinput set-prop 'ASUE1409:00 04F3:3157 Touchpad' 'libinput Tapping Enabled' 1
 
 # xset s 360 300 &
